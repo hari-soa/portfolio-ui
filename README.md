@@ -26,7 +26,7 @@ Personal one-page portfolio built in React.js (Full-Stack Developer and AI Engin
 ## Installation
 
 ```bash
-git clone https://github.com/hari-soa/portfolio-frontend.git
+git clone https://github.com/hari-soa/portfolio-ui.git
 cd portfolio
 npm install
 cp .env.example .env
