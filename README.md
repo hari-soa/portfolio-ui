@@ -1,4 +1,4 @@
-# My Portfolio
+# Portfolio
 
 Personal one-page portfolio built in React.js (Full-Stack Developer and AI Engineer), structured with a clear Model-View-Controller (MVC) separation and an owner-only content management workspace.
 
@@ -54,8 +54,6 @@ See `.env.example` for placeholder keys (never commit real secrets):
 src/
 ├── config/        # Theme modes, project statuses, storage keys, routes
 ├── models/        # Initial portfolio schema and placeholder definitions
-├── services/      # Storage persistence, file validation, API client
-├── controllers/   # Theme and portfolio state controllers (hooks)
 ├── styles/        # Design tokens, global styles, CSS Modules
 ├── components/    # Reusable UI components and modals
 ├── layouts/       # Public layout shell
@@ -67,7 +65,6 @@ src/
 ## Architecture Overview
 
 - Model (`src/models/`, `src/services/`): Holds the portfolio data structure, file type/size checks, local persistence, and backend API requests.
-- Controller (`src/controllers/`): Coordinates theme resolution, project status filtering, modal/admin state, notifications, and CRUD mutations.
 - View (`src/pages/`, `src/components/`, `src/layouts/`, `src/styles/`): Renders semantic English UI sections and modular CSS styles without embedding business logic.
 
 ## Authentication, Authorization & File Uploads
