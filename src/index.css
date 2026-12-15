@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #faf9f6;
+  --bg-secondary: #f2efe9;
+  --bg-card: #ffffff;
+  --text-primary: #141413;
+  --text-secondary: #575550;
+  --text-muted: #8a8780;
+  --line: #e5e2dc;
+  --accent: #1e3a8a;
+  --accent-soft: rgba(30, 58, 138, 0.08);
+  --badge-completed-bg: #ecfdf5;
+  --badge-completed-text: #065f46;
+  --badge-progress-bg: #eff6ff;
+  --badge-progress-text: #1e40af;
+  --badge-upcoming-bg: #fffbeb;
+  --badge-upcoming-text: #92400e;
+}
+
+:root[data-theme="dark"] {
+  --bg-primary: #0d0e11;
+  --bg-secondary: #15171c;
+  --bg-card: #1a1d24;
+  --text-primary: #f3f2ee;
+  --text-secondary: #a3a19b;
+  --text-muted: #6e6d68;
+  --line: #2a2e39;
+  --accent: #60a5fa;
+  --accent-soft: rgba(96, 165, 250, 0.12);
+  --badge-completed-bg: rgba(16, 185, 129, 0.14);
+  --badge-completed-text: #6ee7b7;
+  --badge-progress-bg: rgba(59, 130, 246, 0.14);
+  --badge-progress-text: #93c5fd;
+  --badge-upcoming-bg: rgba(245, 158, 11, 0.14);
+  --badge-upcoming-text: #fcd34d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
