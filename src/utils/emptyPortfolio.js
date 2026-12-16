@@ -1,0 +1,20 @@
+export const EMPTY_PORTFOLIO = {
+  profile: {
+    fullName: "",
+    role: "",
+    tagline: "",
+    bio: "",
+    approach: "",
+    interests: [],
+    portrait: null,
+    email: "",
+    githubUrl: "",
+    linkedinUrl: "",
+    location: "",
+  },
+  education: [],
+  pathways: [],
+  skillCategories: [],
+  certifications: [],
+  projects: [],
+};
