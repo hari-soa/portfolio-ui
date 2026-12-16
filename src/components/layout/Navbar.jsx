@@ -79,13 +79,15 @@ export const Navbar = ({
             })}
           </div>
 
-          <button
-            type="button"
-            onClick={onOpenOwnerArea}
-            className={OWNER_BUTTON}
-          >
-            {isAuthenticated ? "Manage content" : "Owner sign in"}
-          </button>
+          {onOpenOwnerArea && (
+            <button
+              type="button"
+              onClick={onOpenOwnerArea}
+              className={OWNER_BUTTON}
+            >
+              {isAuthenticated ? "Manage content" : "Owner sign in"}
+            </button>
+          )}
 
           <button
             type="button"
