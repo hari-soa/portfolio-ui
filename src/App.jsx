@@ -9,8 +9,9 @@ import {
   getDisplayedErrorMessage,
 } from "./components/common/ResourceStatus";
 import Toast from "./components/common/Toast";
+import HomePage from "./pages/HomePage";
 import { getPortfolio } from "./services/portfolioService";
-import { APP_LAYOUT, APP_MAIN } from "./styles/AppStyles";
+import { APP_LAYOUT } from "./styles/AppStyles";
 import { EMPTY_PORTFOLIO } from "./utils/emptyPortfolio";
 import { RESOURCE_STATUS, useLiveResource } from "./utils/useLiveResource";
 import { useTheme } from "./utils/useTheme";
@@ -49,7 +50,7 @@ const App = () => {
             onRetry={portfolioResource.reload}
           />
         )}
-        <main id="home" className={APP_MAIN}></main>
+        <HomePage portfolio={portfolio} />
       </>
     );
   };
