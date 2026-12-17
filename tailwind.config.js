@@ -14,6 +14,7 @@ export default {
         line: "var(--line)",
         accent: "var(--accent)",
         accentSoft: "var(--accent-soft)",
+        onAccent: "var(--on-accent)",
         completedBg: "var(--badge-completed-bg)",
         completedText: "var(--badge-completed-text)",
         progressBg: "var(--badge-progress-bg)",
