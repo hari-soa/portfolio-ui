@@ -2,6 +2,7 @@ import About from "../components/sections/About";
 import Education from "../components/sections/Education";
 import Hero from "../components/sections/Hero";
 import Pathways from "../components/sections/Pathways";
+import Skills from "../components/sections/Skills";
 import { APP_MAIN } from "../styles/AppStyles";
 import { SECTION_DIVIDER } from "../styles/SectionStyles";
 
@@ -18,6 +19,8 @@ export const HomePage = ({ portfolio }) => (
     <Education education={portfolio.education} />
     <hr className={SECTION_DIVIDER} />
     <Pathways pathways={portfolio.pathways} />
+    <hr className={SECTION_DIVIDER} />
+    <Skills skillCategories={portfolio.skillCategories} />
   </main>
 );
 
