@@ -1,5 +1,4 @@
 export const EDUCATION_LIST = "space-y-4 lg:col-span-8";
-export const EDUCATION_INTRO = "mt-3 text-sm leading-relaxed text-textSecondary";
 export const EDUCATION_CARD =
   "rounded-2xl border border-line bg-bgCard p-6 transition-all";
 export const EDUCATION_CARD_HEADER =
