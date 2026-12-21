@@ -38,3 +38,21 @@ export const splitTags = (text) =>
     .split(",")
     .map((tag) => tag.trim())
     .filter((tag) => tag !== "");
+
+const DATA_URL_HEADER_PATTERN = /^data:([^;]+);base64$/;
+const REVOKE_DELAY_MS = 60000;
+
+export const dataUrlToBlob = (dataUrl) => {
+  const [header, base64Content] = dataUrl.split(",");
+  const mimeType = DATA_URL_HEADER_PATTERN.exec(header)?.[1];
+  const bytes = Uint8Array.from(atob(base64Content), (character) =>
+    character.charCodeAt(0),
+  );
+  return new Blob([bytes], { type: mimeType });
+};
+
+export const openDataUrlInNewTab = (dataUrl) => {
+  const objectUrl = URL.createObjectURL(dataUrlToBlob(dataUrl));
+  window.open(objectUrl, "_blank", "noopener");
+  setTimeout(() => URL.revokeObjectURL(objectUrl), REVOKE_DELAY_MS);
+};
