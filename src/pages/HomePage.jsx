@@ -1,4 +1,5 @@
 import About from "../components/sections/About";
+import Certifications from "../components/sections/Certifications";
 import Education from "../components/sections/Education";
 import Hero from "../components/sections/Hero";
 import Pathways from "../components/sections/Pathways";
@@ -21,6 +22,8 @@ export const HomePage = ({ portfolio }) => (
     <Pathways pathways={portfolio.pathways} />
     <hr className={SECTION_DIVIDER} />
     <Skills skillCategories={portfolio.skillCategories} />
+    <hr className={SECTION_DIVIDER} />
+    <Certifications certifications={portfolio.certifications} />
   </main>
 );
 
